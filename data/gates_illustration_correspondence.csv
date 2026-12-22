@@ -1,0 +1,186 @@
+illustration,ID,official_name,plant_trace_crops,missing_names
+p007_01,ID028,Eca-patli,p001_plant_001.png,NA
+p007_02,ID049,Iztac oco-xochitl,p001_plant_002.png,NA
+p007_03,ID150,Te-amoxtli,p001_plant_003.png,NA
+p008_01,ID092,Chipauac xihuitl,p002_plant_001.png,NA
+p008_02,ID220,Tla-yapaloni,p002_plant_002.png,NA
+p008_03,ID198,Tlal-ahuehuetl,p002_plant_003.png,NA
+p009_01,ID251,Quauhtla xoxocoyolin,p002_plant_004.png,NA
+p010_01,ID176,Tezon-patli,p003_plant_001.png,NA
+p010_02,ID103,Huitz-quilitl,p003_plant_002.png,NA
+p010_03,ID163,Tequam-maitl,p003_plant_003.png,NA
+p011_01,ID012,Xiuh-amolli,p003_plant_004.png,NA
+p012_01,ID184,Xiuhuitl tonalco-mochiva hahuachcho,p004_plant_001.png,NA
+p014_01,ID240,Xal-tomatl,p005_plant_001.png,NA
+p014_02,ID110,Matlal-xochitl,p005_plant_002.png,NA
+p017_01,ID250,Ohua-xoxocoyolin,p006_plant_001.png,NA
+p018_01,ID107,Malinalli,p007_plant_001.png,NA
+p019_01,ID172,Tetzmitl,p007_plant_002.png,NA
+p019_02,ID164,Tequixqui-zacatl,p007_plant_003.png,NA
+p020_01,ID221,Tlazol-patli,p008_plant_001.png,NA
+p020_02,ID077,Huihuitzyo-cochiz-xihuitl,p008_plant_002.png,NA
+p020_03,ID076,Cochiz-xihuitl,p008_plant_003.png,NA
+p022_01,ID112,Maza-yelli,p009_plant_001.png,NA
+p022_02,ID252,xoxouhca-patli,p009_plant_002.png,NA
+p022_03,ID213,Tlaquilin,p009_plant_003.png,NA
+p024_01,ID236,Tzon-pilihuiz-xihuitl,p010_plant_001.png,NA
+p024_02,ID015,A-toch-ietl,p010_plant_002.png,NA
+p025_01,ID039,Iztac-patli,p010_plant_003.png,NA
+p026_01,ID228,A-tzitzicaztli,p011_plant_001.png,NA
+p028_01,ID124,Teo-nochtli,p012_plant_001.png,NA
+p029_01,ID208,Tlanextia xiuhtontli,p012_plant_002.png,NA
+p029_02,ID150,Te-amoxtli,p012_plant_003.png,NA
+p029_03,ID180,Tol-patlactli,p012_plant_004.png,NA
+p030_01,ID094,Huacal-xochitl,p013_plant_001.png,NA
+p030_02,NA,NA,p013_plant_002.png,Tepitoton te-amoxtli
+p031_01,ID041,Teo-iztaquilitl,p013_plant_003.png,NA
+p032_01,ID142,Quauhtla xoxocoyolin,p014_plant_001.png,NA
+p033_01,ID033,Ez-patli,p014_plant_002.png,NA
+p033_02,ID100,Huitz-colotli,p014_plant_003.png,NA
+p034_01,ID215,Tlatlanquaye,p016_plant_001.png,NA
+p036_01,ID128,Papalo-quilitl,p015_plant_001.png,NA
+p036_02,ID116,Mexix-quilitl,p015_plant_002.png,NA
+p037_01,NA,NA,p015_plant_003.png,Tlaco-xilo xochitl
+p037_02,NA,NA,p015_plant_004.png,Tzopelicacococ
+p038_01,ID168,Te-xiyotl,p017_plant_001.png,NA
+p038_02,ID154,Te-memetla,p017_plant_002.png,NA
+p039_01,NA,NA,p018_plant_002.png,Tlal-quequetzal
+p040_01,NA,NA,p019_plant_001.png,Tlal-mizquitl
+p041_01,ID400,Tlah-chinolpan-ixua xihuitl,p019_plant_002.png,NA
+p041_02,ID178,Tolohua xihuitl,p019_plant_003.png,NA
+p042_01,ID257,Tonatiuh yxiuh v1,p018_plant_001.png,NA
+p043_01,ID148,Quetzal-xoxouca-patli,p020_plant_001.png,NA
+p045_01,ID214,Tlatlacotic,p021_plant_001.png,NA
+p046_01,ID217,Tlatlaolton,p022_plant_001.png,NA
+p046_02,ID233,Tzitzicton,p022_plant_002.png,NA
+p046_03,ID045,Itzquin-patli,p022_plant_003.png,NA
+p047_01,ID126,Nonochton azcapanixua,p022_plant_004.png,NA
+p048_01,ID190,Tlaca-camotli,p023_plant_001.png,NA
+p049_01,ID178,Tolohua xihuitl,p023_plant_002.png,NA
+p049_02,ID121,Nexehuac,p023_plant_003.png,NA
+p050_01,ID020,A-yecotli,p024_plant_001.png,NA
+p051_01,ID041,Teo-iztaquilitl,p024_plant_002.png,NA
+p051_02,ID258,Tonatiuh yxiuh v2,p024_plant_003.png,NA
+p052_01,ID082,Copaliyac-xiuhtontli,p025_plant_001.png,NA
+p053_01,ID241,Xa-xocotl,p025_plant_002.png,NA
+p054_01,ID032,Elo-zacatl,p026_plant_001.png,NA
+p054_02,ID208,Tlanextia xiuhtontli,p026_plant_002.png,NA
+p055_01,ID104,Quauhtla huitz-quilitl,p026_plant_003.png,NA
+p055_02,ID097,Huelic-patli,p026_plant_004.png,NA
+p057_01,ID165,Te-tzapotl,p027_plant_001.png,NA
+p057_02,ID096,Tlal-huaxin,p027_plant_002.png,NA
+p058_01,ID205,Tla-nen-popoloua,p028_plant_001.png,NA
+p059_01,ID101,Huihuitz-mallotic,p028_plant_002.png,NA
+p059_02,ID072,Coanenepilli,p028_plant_003.png,NA
+p060_01,ID108,Mamaxtla,p029_plant_001.png,NA
+p060_02,ID043,Tlaco-izqui-xochitl,p029_plant_002.png,NA
+p061_01,ID085,Coyo-xihuitl,p029_plant_003.png,NA
+p062_01,ID131,Piltzinte-couh-xochitl,p030_plant_001.png,NA
+p062_02,ID133,Quappo-quietl,p030_plant_002.png,NA
+p063_01,ID252,xoxouhca-patli,p030_plant_003.png,NA
+p064_01,ID053,Te-xochitl yamanqui,p031_plant_001.png,NA
+p064_02,ID233,Tzitzicton,p031_plant_002.png,NA
+p065_01,ID028,Eca-patli,p031_plant_003.png,NA
+p065_02,ID003,A-chilli,p031_plant_004.png,NA
+p066_01,ID105,Huitzihtzil-xochitl,p032_plant_001.png,NA
+p067_01,ID186,Totonqui xochitl,p032_plant_002.png,NA
+p067_02,ID131,Piltzinte-couh-xochitl,p032_plant_003.png,NA
+p067_03,ID086,Coz-canantzi,p032_plant_004.png,NA
+p067_04,ID159,Tepa-quilti xiuhtontli,p032_plant_005.png,NA
+p067_05,ID119,Mocuepani-xochitl,p032_plant_006.png,NA
+p067_06,ID183,Tonal-xochitl,p032_plant_007.png,NA
+p067_07,ID186,Totonqui xochitl,p032_plant_008.png,NA
+p067_08,ID067,Cecen-tlacol,p032_plant_009.png,NA
+p067_09,ID245,Xiuh-patli,p032_plant_010.png,NA
+p067_10,ID115,Metzli-yzacauh,p032_plant_011.png,NA
+p067_11,ID098,Huetzcani xochitl,p032_plant_012.png,NA
+p068_01,ID152,Temahuitztih-quahuitl,p033_plant_001.png,NA
+p068_02,ID212,Tlapol-cacahuatl,p033_plant_002.png,NA
+p068_03,ID174,Texcal-ama-coztli,p033_plant_003.png,NA
+p068_04,ID075,Cohua-xocotl,p033_plant_009.png,NA
+p068_05,ID040,Iztac-quahuitl,p033_plant_010.png,NA
+p068_06,ID035,Teo-ezquahuitl,p033_plant_011.png,NA
+p068_07,ID037,Huitz-quahuitl,p033_plant_012.png,NA
+p069_01,ID197,Tla-cuilol-quahuitl,p033_plant_004.png,NA
+p069_02,ID181,Tomaz-quitl,p033_plant_005.png,NA
+p069_03,ID209,Tlanextia quahuitl,p033_plant_006.png,NA
+p069_04,ID262,Xococ quahuitl,p033_plant_007.png,NA
+p069_05,ID158,Te-papa-quilti-quahuitl,p033_plant_008.png,NA
+p069_06,ID152,Temahuitztih-quahuitl,p033_plant_013.png,NA
+p069_07,ID137,Quauh-huitzihtzil-xochitl,p033_plant_014.png,NA
+p069_08,ID030,Elo-xochitl,p033_plant_015.png,NA
+p069_09,ID042,Izqui-xochitl,p033_plant_016.png,NA
+p069_10,ID024,Quetzal-ylin,p033_plant_017.png,NA
+p073_01,ID104,Quauhtla huitz-quilitl,p034_plant_001.png,NA
+p073_02,ID215,Tlatlanquaye,p034_plant_002.png,NA
+p074_01,ID068,Centzon-xochitl,p035_plant_001.png,NA
+p074_02,ID007,Ahquiztli,p035_plant_002.png,NA
+p077_01,ID079,Colo-mecatl,p036_plant_001.png,NA
+p078_01,ID089,Chichic texcal-amatl,p037_plant_001.png,NA
+p079_01,ID001,Aca-capac-quilitl,p037_plant_002.png,NA
+p079_02,ID026,A-zaca-tzontli,p037_plant_003.png,NA
+p079_03,ID226,Tzayanal-quilitl,p037_plant_004.png,NA
+p079_04,ID002,Acatl,p037_plant_005.png,NA
+p080_01,ID222,Tlazol-teo-zacatl,p038_plant_001.png,NA
+p080_02,ID220,Tla-yapaloni,p038_plant_002.png,NA
+p080_03,ID017,A-xocotl,p038_plant_003.png,NA
+p080_04,ID091,Chicom-acatl,p038_plant_004.png,NA
+p081_01,ID014,A-quahuitl,p038_plant_005.png,NA
+p082_01,ID087,Cuecuetz-patli,p039_plant_001.png,NA
+p083_01,ID215,Tlatlanquaye,p039_plant_002.png,NA
+p084_01,ID022,Ylin,p040_plant_001.png,NA
+p084_02,ID198,Tlal-ahuehuetl,p040_plant_002.png,NA
+p085_01,ID140,Quauh-tzitzicaztli,p040_plant_003.png,NA
+p085_02,ID166,Te-tzitzicaztli,p040_plant_004.png,NA
+p085_03,ID229,Colo-tzitzicaztli,p040_plant_005.png,NA
+p085_04,ID129,Patlahuac tzitzicaztli,p040_plant_006.png,NA
+p085_05,ID246,Xiuh-tlemaitl,p040_plant_007.png,NA
+p086_01,ID227,Tzihuac-copalli,p042_plant_001.png,NA
+p086_02,ID193,Tlaco-ecapatli,p042_plant_002.png,NA
+p087_01,ID147,Quetzal-misquitl,p042_plant_003.png,NA
+p087_02,ID061,Tlal-cacapol,p042_plant_004.png,NA
+p087_03,ID071,Cimatl,p042_plant_005.png,NA
+p088_01,ID401,Elo-capolin,p041_plant_001.png,NA
+p088_02,NA,NA,p041_plant_002.png,Tlatzcan
+p088_03,ID006,Ahuatl,p041_plant_003.png,NA
+p089_01,ID254,Zaca-matlalin,p041_plant_004.png,NA
+p089_02,ID028,Eca-patli,p041_plant_005.png,NA
+p090_01,ID125,Tlaloc-nochtli,p043_plant_001.png,NA
+p091_01,ID018,Ayauh-quahuitl,p043_plant_002.png,NA
+p091_02,ID056,Quauh-yyauhtli,p043_plant_003.png,NA
+p094_01,ID145,Quetzal-atzonyatl,p044_plant_001.png,NA
+p094_02,ID004,Acoco-xihuitl,p044_plant_002.png,NA
+p094_03,ID167,Te-tzitzilin,p044_plant_003.png,NA
+p095_01,ID135,Quauh-yayahual,p044_plant_004.png,NA
+p095_02,ID005,Acxoyatl,p044_plant_005.png,NA
+p096_01,ID238,Tzotzoca-xihuitl,p045_plant_001.png,NA
+p097_01,ID060,Cacalo-xochitl,p045_plant_002.png,NA
+p097_02,ID120,Necouh xochitl,p045_plant_003.png,NA
+p098_01,ID062,Cacaua-xochitl,p046_plant_001.png,NA
+p098_02,ID058,Yollo-xochitl,p046_plant_002.png,NA
+p099_01,ID189,Totoloctzin,p046_plant_003.png,NA
+p099_02,ID182,Tonaca-xochitl,p046_plant_004.png,NA
+p099_03,ID185,Ayauh-tonan-yxiuh,p046_plant_005.png,NA
+p100_01,ID093,Chiyava xihuitl,p047_plant_001.png,NA
+p102_01,ID255,Zozoyatic,p048_plant_001.png,NA
+p103_01,ID161,Tepe-papalo-quilitl,p048_plant_002.png,NA
+p104_01,ID113,Meca-xochitl,p049_plant_001.png,NA
+p104_02,ID224,Tlil-xochitl,p049_plant_002.png,NA
+p104_03,NA,NA,p049_plant_003.png,Huey-nacaztli
+p104_04,NA,NA,p049_plant_004.png,Copalxocotl
+p106_01,ID134,Quauh-alahuac,p050_plant_001.png,NA
+p106_02,ID070,Cihua-patli,p050_plant_002.png,NA
+p106_03,ID143,Quetzal-ahuexotl,p050_plant_003.png,NA
+p107_01,ID009,Ahuiyac-xihuitl,p050_plant_004.png,NA
+p108_01,ID031,Xiuh-elo-quilitl,p051_plant_001.png,NA
+p108_02,ID195,Tlaco-popotli,p051_plant_002.png,NA
+p109_01,ID036,Iztac huitz-quahuitl,p051_plant_003.png,NA
+p109_02,ID025,Ayo-nelhuatl,p051_plant_004.png,NA
+p110_01,ID132,Pozahualiz-xiuhtontli,p052_plant_001.png,NA
+p110_02,ID248,Xomalin,p052_plant_002.png,NA
+p110_03,ID188,Totec-yxiuh,p052_plant_003.png,NA
+p111_01,ID177,Tohmiyo-xihuitl,p052_plant_004.png,NA
+p111_02,ID114,Memeya xiuhtontli,p052_plant_005.png,NA
+p113_01,ID265,A-camallo-tetl v1,p053_plant_001.png,NA
+p113_02,ID081,Coltotzin,p053_plant_002.png,NA
+p115_01,ID024,Quetzal-ylin,p054_plant_001.png,NA
